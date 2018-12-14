@@ -10,7 +10,7 @@ Le projet "Attribution des options" consiste à répondre à une problématique 
 
 ### Index : 
 * Installation
-* Manuel d'utilisation
+* [Manuel d'utilisation](https://github.com/Sentenza013/Affectation/wiki/Manuel-d'utilisation)
 * Bugs et TODO list
 
 
