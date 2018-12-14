@@ -1,10 +1,4 @@
 ## Les bugs
-
-Les bugs que nous avons actuellement sur notre site :
-
--	Impossible de lancer le site sur « Firefox »
-
-il s’avère que le moteur de recherche affiche : contenu corrompu.
-
--	On ne peut pas éditer le corps d'un mail comme on le souhaite.
-(retour à la ligne + tabulation)
+-	Impossible de lancer de lancer l'algorithme d’affectation sur « Firefox »
+-	On ne peut pas éditer le corps d'un mail comme on le souhaite (retour à la ligne + tabulation)
+-	Enseignant | initialisation des options : obligation de mettre option 1 puis 2 etc... sinon fonctionne pas
