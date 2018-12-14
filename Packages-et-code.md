@@ -4,7 +4,7 @@ Tout comme l'utilisation du site la partie code est séparé en une partie ensei
 
 ###  La partie Enseignant : 
 
-* Resultat : 
+* **Resultat :** 
 
 Cette partie concerne la partie affectation/génération des résultats.
 
@@ -14,7 +14,7 @@ Affectation2.php est notre algorithme d'affectation. Ce dernier est en JavaScrip
 
 
 
-* AccueilEnseignant.php : 
+* **AccueilEnseignant.php : **
 
 Page principale du coté enseignant qui contient tout ce que peut faire un enseignant. On aura toutes les redirections vers les différentes options implémenter coté enseignant qui se feront par le biais de cette page.
 
