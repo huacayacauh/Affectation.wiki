@@ -14,4 +14,4 @@ Le projet "Attribution des options" consiste à répondre à une problématique 
 * [Bugs & TODO-list](https://github.com/Sentenza013/Affectation/wiki/Bugs---TODO-list)
 
 
-### [Spécification du système de crédit](https://github.com/Sentenza013/Affectation/wiki/Sp%C3%A9cifications-du-syst%C3%A8me-de-cr%C3%A9dit)
+# [Spécification du système de crédit](https://github.com/Sentenza013/Affectation/wiki/Sp%C3%A9cifications-du-syst%C3%A8me-de-cr%C3%A9dit)
