@@ -39,7 +39,7 @@ Dans toutes ces listes on va mélanger entre eux tous les étudiants qui ont le 
 
 Après ça on a tout ce qui faut pour lancer l'algorithme d'affectation.
 
-
+```
 Première étape : Pour TOUS les étudiants on va regarder leur premier choix.
 
 On repère la position de l'étudiant dans la liste correspondant a son premier choix
@@ -54,3 +54,4 @@ on va juste regarder l'étudiant suivant.
 Si au cours de la première étape au moins un étudiant a été affecté ça signifie que d'autres étudiants pas encore
 affecté ont pu "remonter" dans cette liste.
 On va donc recommencer la première étape tant qu'on arrive à affecter au moins un étudiant.
+```
