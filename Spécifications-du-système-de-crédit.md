@@ -1,4 +1,18 @@
 ## Qu'est ce que le système de crédits ?
+Nous avons décidé de nous pencher sur une méthode alternative à la méthode basique d’affectations des options (algorithme de mariage stable) car plusieurs membres du groupe se sont retrouvés affectés à une matière qu’ils ne souhaitaient avoir dans les années antérieurs.
+Le système de crédits a pour but de traiter deux cas de figures différents : 
+
+1. Soit un étudiant veut absolument suivre une UE et les autres UE ne lui plaise pas plus que cela, il pourra faire le choix de mettre la majorité de ses crédits « 70% » sur l’UE de son choix. Il sera certes très avantagé sur son premier choix dû au grand nombre de crédits mais il sera défavorisé sur ses autres choix. 
+
+1. Dans un second cas, l’étudiant est assez ouvert sur plusieurs UE qui lui sont proposées dans ce cas cet étudiant pourra répartir ses crédits de manière plus homogènes. Ainsi ses chances seront réparties de manière équitable sur les UE qu’il a choisi. 
+
+Si nous avons un nombre « n » d’UE, l’étudiant se verra attribuer la somme de 
+« 2 *n » crédits.
+
+Les crédits ne peuvent pas être répartie n’importe comment. 
+-    Au plus 70% des crédits peuvent être placer sur une UE.
+-    50% des UE doivent avoir au minimum un crédit. 
+-    La totalité des crédits doit être répartie sur l’ensemble des UE.
 
 ## Comment ça fonctionne ?
 
