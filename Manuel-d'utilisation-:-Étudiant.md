@@ -1,9 +1,9 @@
-##  Utilisation par un étudiant :
+##  Utilisation par un étudiant# 
 photo ici
 
 En tant qu'étudiant, vous aurez accès au formulaire de choix des options dès que celui-ci est disponible.
 
-#Distribution des points
+#Distribution des points# ## 
 
 Vous avez la possibilité de distribuer vos points parmi les options disponible selon quelques règles :
 	- Plus une option possède de points, plus vous aurez de chance d'y être affecté.
