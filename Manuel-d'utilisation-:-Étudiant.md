@@ -1,5 +1,5 @@
 ##  Utilisation par un étudiant
-photo ici
+![](http://sebastien.lamblin.etu.perso.luminy.univ-amu.fr/site/image/Utilisation_etudiant.png)
 
 En tant qu'étudiant, vous aurez accès au formulaire de choix des options dès que celui-ci est disponible.
 
@@ -13,8 +13,7 @@ Vous avez la possibilité de distribuer vos points parmi les options disponible 
 
 Une fois la distribution terminée, appuyez sur "Envoyer" pour valider votre distribution. Il ne vous reste plus qu'à attendre de recevoir les résultats !
 
-
-photo ici 
+![](http://sebastien.lamblin.etu.perso.luminy.univ-amu.fr/site/image/formulaire.png)
 
 ## Comment ça fonctionne ?
 
