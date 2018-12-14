@@ -36,15 +36,22 @@ Le raisonnement reste le même pour les n options.
 C'est à ce moment qu'on fait intervenir la touche d'aléatoire pour rendre les choses équitables.
 Dans toutes ces listes on va mélanger entre eux tous les étudiants qui ont le même nombre de crédits.
 
+
 Après ça on a tout ce qui faut pour lancer l'algorithme d'affectation.
 
+```
 Première étape : Pour TOUS les étudiants on va regarder leur premier choix.
-    On repère la position de l'étudiant dans la liste correspondant a son premier choix
-    Si la position de l'étudiant < effectif restant pour cette UE  
-        Alors, on va affecter cette UE à l'étudiant.
-        On va ensuite enlever l'étudiant de TOUTES les listes correspondant aux UE (L'étudiant n'ayant plus à être affecté on le supprime pour faire "remonter" d'une position les élèves pas encore affecté).
-        On décrémente de 1 l'effectif restant pour l'UE.
-     Sinon on ne fait rien pour le moment, on va juste regarder l'étudiant suivant.
 
-Si au cours de la première étape au moins un étudiant a été affecté ça signifie que d'autres étudiants pas encore affecté ont pu "remonter" dans cette liste.
+On repère la position de l'étudiant dans la liste correspondant a son premier choix
+
+    Si la position de l'étudiant < effectif restant pour cette UE  
+      Alors, on va affecter cette UE à l'étudiant.
+      On va ensuite enlever l'étudiant de TOUTES les listes correspondant aux UE (L'étudiant n'ayant plus
+à être affecté on le supprime pour faire "remonter" d'une position les élèves pas encore affecté).
+      On décrémente de 1 l'effectif restant pour l'UE.Sinon on ne fait rien pour le moment, 
+on va juste regarder l'étudiant suivant.
+
+Si au cours de la première étape au moins un étudiant a été affecté ça signifie que d'autres étudiants pas encore
+affecté ont pu "remonter" dans cette liste.
 On va donc recommencer la première étape tant qu'on arrive à affecter au moins un étudiant.
+```
