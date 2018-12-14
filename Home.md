@@ -11,7 +11,6 @@ Souhaitant attribuer des options à un grand nombre d'élèves selon différente
 * Timothie GEULIN: timothie.geulin@etu.univ-amu.fr
 
 ### Index : 
-* Installation
 * [Manuel d'utilisation](https://github.com/Sentenza013/Affectation/wiki/Manuel-d'utilisation)
 * [Packages et code](https://github.com/Sentenza013/Affectation/wiki/Packages-et-code)
 * [Bugs & TODO-list](https://github.com/Sentenza013/Affectation/wiki/Bugs-&-TODO-list)
