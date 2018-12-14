@@ -21,11 +21,13 @@ Les informations à renseigner sont :
 * Effectif de l'UE
 * Code de l'UE
 
+![](https://github.com/Sentenza013/Affectation/blob/master/image/creation_option%203.png)
+
 Une fois les informations remplies, vous pouvez appuyer sur le bouton "Envoyer" pour valider définitivement les modifications.
 
 Le second bouton **"Supprimer une option ou des options"** permet comme son nom l'indique de supprimer une option. Vous n'aurez qu'à renseigner le numéro de l'option et valider pour la supprimer.
 
-https://github.com/Sentenza013/Affectation/blob/master/image/creation_option%203.png
+![](https://github.com/Sentenza013/Affectation/blob/master/image/supression%20option.png)
 
 
 ## 2 – Ajout des étudiants
