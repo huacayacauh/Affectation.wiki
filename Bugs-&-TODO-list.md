@@ -7,4 +7,8 @@
 ## TODO list
 ### Partie enseignant : 
 * Refonte complète de la partie enseignante qui n'est ni ergonomique, ni intuitive.
-* Créer interface/menu pour pouvoir interagir directement avec la Base de données. 
+* Créer interface/menu pour pouvoir interagir directement avec la Base de données.
+* Mettre en place une deadline et pouvoir la modifié.
+
+### Partie étudiant : 
+* Rendre le formulaire adaptatif selon le nombre d'options à affecté (limité a 2 pour le moment).
