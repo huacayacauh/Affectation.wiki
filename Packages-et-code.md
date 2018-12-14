@@ -14,7 +14,7 @@ Affectation2.php est notre algorithme d'affectation. Ce dernier est en JavaScrip
 
 
 
-* **AccueilEnseignant.php : **
+* **AccueilEnseignant.php :**
 
 Page principale du coté enseignant qui contient tout ce que peut faire un enseignant. On aura toutes les redirections vers les différentes options implémenter coté enseignant qui se feront par le biais de cette page.
 
