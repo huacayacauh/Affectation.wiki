@@ -3,7 +3,7 @@ photo ici
 
 En tant qu'étudiant, vous aurez accès au formulaire de choix des options dès que celui-ci est disponible.
 
-# Distribution des points
+## Distribution des points
 
 Vous avez la possibilité de distribuer vos points parmi les options disponible selon quelques règles :
 	- Plus une option possède de points, plus vous aurez de chance d'y être affecté.
@@ -16,7 +16,7 @@ Une fois la distribution terminée, appuyez sur "Envoyer" pour valider votre dis
 
 photo ici 
 
-# Comment ça fonctionne ?
+## Comment ça fonctionne ?
 
 Comment l'application procède-t-elle pour affecter rapidement et justement les étudiants selon leurs choix et les limites imposées ?
 
