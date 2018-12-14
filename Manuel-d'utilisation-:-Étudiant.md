@@ -1,5 +1,5 @@
 ##  Utilisation par un étudiant
-![](http://sebastien.lamblin.etu.perso.luminy.univ-amu.fr/site/image/Utilisation_etudiant.png)
+![](https://github.com/Sentenza013/Affectation/blob/master/image/Utilisation%20etudiant.png)
 
 En tant qu'étudiant, vous aurez accès au formulaire de choix des options dès que celui-ci est disponible.
 
@@ -14,7 +14,7 @@ Vous avez la possibilité de distribuer vos points parmi les options disponible 
 
 Une fois la distribution terminée, appuyez sur "Envoyer" pour valider votre distribution. Il ne vous reste plus qu'à attendre de recevoir les résultats !
 
-![](http://sebastien.lamblin.etu.perso.luminy.univ-amu.fr/site/image/formulaire.png)
+![](https://github.com/Sentenza013/Affectation/blob/master/image/formulaire.png)
 
 ## Comment ça fonctionne ?
 
