@@ -9,5 +9,8 @@ Le projet "Attribution des options" consiste à répondre à une problématique 
 * Timothie GEULIN: timothie.geulin@etu.univ-amu.fr
 
 ### Index : 
+* Installation
+* Manuel d'utilisation
+* Bugs et TODO list
 
 
