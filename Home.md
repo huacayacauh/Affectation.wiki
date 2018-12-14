@@ -16,4 +16,4 @@ Souhaitant attribuer des options à un grand nombre d'élèves selon différente
 * [Bugs & TODO-list](https://github.com/Sentenza013/Affectation/wiki/Bugs---TODO-list)
 * [Spécification du système de crédit](https://github.com/Sentenza013/Affectation/wiki/Sp%C3%A9cifications-du-syst%C3%A8me-de-cr%C3%A9dit)
 
-[tutoriel](https://livre.fnac.com/a7595704/Mademoiselle-Navie-Comment-ne-pas-devenir-un-vieux-con)
+
