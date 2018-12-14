@@ -1,4 +1,4 @@
-# Les bugs que nous avons référencé
+# Les bugs
 
 Les bugs que nous avons actuellement sur notre site :
 
