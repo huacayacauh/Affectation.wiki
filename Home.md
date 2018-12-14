@@ -4,11 +4,8 @@ Le projet "Attribution des options" consiste à répondre à une problématique 
 
 ### Auteurs : 
 Anthony PINATEL: anthony.pinatel@etu.univ-amu.fr
-
 Sébastien LAMBLIN: sebastien.lamblin@etu.univ-amu.fr
-
 Théodore GUEGUEN: theodore.gueguen@etu.univ-amu.fr
-
 Timothie GEULIN: timothie.geulin@etu.univ-amu.fr
 
 ### Index : 
