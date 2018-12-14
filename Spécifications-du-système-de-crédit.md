@@ -51,7 +51,7 @@ On repère la position de l'étudiant dans la liste correspondant a son premier 
       On décrémente de 1 l'effectif restant pour l'UE.Sinon on ne fait rien pour le moment, 
 on va juste regarder l'étudiant suivant.
 
-Si au cours de la première étape au moins un étudiant a été affecté ça signifie que d'autres étudiants pas encore
-affecté ont pu "remonter" dans cette liste.
+Si au cours de la première étape au moins un étudiant a été affecté ça signifie que d'autres étudiants 
+pas encore affecté ont pu "remonter" dans cette liste.
 On va donc recommencer la première étape tant qu'on arrive à affecter au moins un étudiant.
 ```
