@@ -59,6 +59,8 @@ Même chose que l'étape 1 sauf qu'on regarde le choix 2.
 Si on fait une affectation on repasse à l'étape 1 pour les places potentiellement libérées.
 
 Etc... pour le choix 3, 4, ... n
+Tant qu'il nous reste des étudiants à affecter
+
 * L'étudiant n'ayant plus à être affecté on le supprime pour faire "remonter" d'une position les élèves pas encore affecté
 
 ** Si au cours de la première étape au moins un étudiant a été affecté ça signifie que d'autres étudiants pas encore affecté ont pu "remonter" dans cette liste.
