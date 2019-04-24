@@ -7,7 +7,7 @@ Le système de crédits a pour but de traiter deux cas de figures différents :
 1. Dans un second cas, l’étudiant est assez ouvert sur plusieurs UE qui lui sont proposées dans ce cas cet étudiant pourra répartir ses crédits de manière plus homogènes. Ainsi ses chances seront réparties de manière équitable sur les UE qu’il a choisi. 
 
 Si nous avons un nombre « n » d’UE, l’étudiant se verra attribuer la somme de 
-« 2 *n » crédits.
+« 2*n » crédits.
 
 Les crédits ne peuvent pas être répartie n’importe comment. 
 -    Au plus 70% des crédits peuvent être placer sur une UE.
@@ -40,22 +40,26 @@ Dans toutes ces listes on va mélanger entre eux tous les étudiants qui ont le 
 Après ça on a tout ce qui faut pour lancer l'algorithme d'affectation.
 
 ```
-Première étape : Pour TOUS les étudiants <**Etu** regarder le premier choix **C1**.
+Étape 1 : Pour TOUS les étudiants Etu regarder le premier choix C1.
 
-Regarder dans la liste correspondant à **C1** la position **P** de **Etu**
-	Si **P** < effectif restant de **C1**
-	Alors **Etu** est affecté à **C1**
+	Soit L, la liste correspondant à l'UE C1
+	Regarder dans L la position P de Etu
 
+	Si P < effectif restant de L
+		Alors Etu est affecté à C1
+		Supprimer Etu de toutes les listes d'UE*
+		Réduire de 1 l'effectif de L
 
+	Sinon rien faire, on passe à l'étudiant suivant.
 
-     Si la position de l'étudiant < effectif restant pour cette UE  
-      Alors, on va affecter cette UE à l'étudiant.
-      On va ensuite enlever l'étudiant de TOUTES les listes correspondant aux UE (L'étudiant n'ayant plus
-à être affecté on le supprime pour faire "remonter" d'une position les élèves pas encore affecté).
-      On décrémente de 1 l'effectif restant pour l'UE.Sinon on ne fait rien pour le moment, 
-on va juste regarder l'étudiant suivant.
+Si on a affecté au moins 1 étudiant, recommencer l'étape 1**
 
-Si au cours de la première étape au moins un étudiant a été affecté ça signifie que d'autres étudiants 
-pas encore affecté ont pu "remonter" dans cette liste.
-On va donc recommencer la première étape tant qu'on arrive à affecter au moins un étudiant.
+Étape 2 : Pour TOUS les étudiants Etu regarder le deuxième choix C2.
+Même chose que l'étape 1 sauf qu'on regarde le choix 2.
+Si on fait une affectation on repasse à l'étape 1 pour les places potentiellement libérées.
+
+Etc... pour le choix 3, 4, ... n
+* L'étudiant n'ayant plus à être affecté on le supprime pour faire "remonter" d'une position les élèves pas encore affecté
+
+** Si au cours de la première étape au moins un étudiant a été affecté ça signifie que d'autres étudiants pas encore affecté ont pu "remonter" dans cette liste.
 ```
