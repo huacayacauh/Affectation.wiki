@@ -40,11 +40,15 @@ Dans toutes ces listes on va mélanger entre eux tous les étudiants qui ont le 
 Après ça on a tout ce qui faut pour lancer l'algorithme d'affectation.
 
 ```
-Première étape : Pour TOUS les étudiants on va regarder leur premier choix.
+Première étape : Pour TOUS les étudiants <**Etu** regarder le premier choix **C1**.
 
-On repère la position de l'étudiant dans la liste correspondant a son premier choix
+Regarder dans la liste correspondant à **C1** la position **P** de **Etu**
+	Si **P** < effectif restant de **C1**
+	Alors **Etu** est affecté à **C1**
 
-    Si la position de l'étudiant < effectif restant pour cette UE  
+
+
+     Si la position de l'étudiant < effectif restant pour cette UE  
       Alors, on va affecter cette UE à l'étudiant.
       On va ensuite enlever l'étudiant de TOUTES les listes correspondant aux UE (L'étudiant n'ayant plus
 à être affecté on le supprime pour faire "remonter" d'une position les élèves pas encore affecté).
