@@ -22,6 +22,8 @@ On définit le terme d'option comme un ensemble d'UE dans lesquelles une seule d
 Pour chaque option, chaque étudiant émet ses vœux sous la forme de crédit pour chaque UE. Au plus il y a de crédits pour une UE au plus il a de chance de se voir attribuer ladite UE.
 Le premier choix correspond à l'UE dans laquelle il y a le plus de crédits etc...
 
+En cas d'égalité entre plusieurs UE pour un étudiant, les choix seront ordonnés selon l'ordre des UE donné par l'enseignant (Par exemple on a autant de crédit sur l'UE 2 et 5, l'UE 2 dans l'ordre des choix sera devant l'UE 5).
+
 Fonctionnement de l'algorithme d'affectation :
 
 Pour chaque option on doit affecter une liste d'étudiant au mieux selon leur choix.
