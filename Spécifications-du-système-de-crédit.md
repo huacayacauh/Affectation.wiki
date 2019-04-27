@@ -74,4 +74,4 @@ Ainsi peut importe l'ordre dans lequel on regarde nos étudiants, pour n'importe
 
 L'ordre importe peu on va donc simplement parcourir notre liste selon l'ordre donné dans le fichier d'entrée.
 
-Si on a plusieurs options à affecter, et qu'un étudiant est affecté à une UE pour l'option 1 ET qu'il a utiliser des crédits pour la même UE lors pour l'option 2, alors on va répartir ces crédits entre ses autres choix.
+Si on a plusieurs options à affecter, et qu'un étudiant est affecté à une UE pour l'option 1 ET qu'il a utiliser des crédits pour la même UE lors pour l'option 2, alors on va répartir ces crédits entre ses autres choix en les respectant.
