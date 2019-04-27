@@ -55,7 +55,7 @@ Pour i de 1 jusqu'à n le nombre d'UE
 
 	Sinon rien faire, on passe à l'étudiant suivant.
 
-Si on a affecté au moins 1 étudiant, on recommence avec la même valeur de i. **
+Si on a affecté au moins 1 étudiant, on modifie pas i. **
 Sinon on incrémente normalement i.
 
 ```
