@@ -63,3 +63,10 @@ Sinon on incrémente normalement i.
 \* L'étudiant n'ayant plus à être affecté on le supprime pour faire "remonter" d'une position les élèves pas encore affecté
 
 ** Si au cours de l'affectation au moins un étudiant a été affecté ça signifie que d'autres étudiants pas encore affecté aient pu "remonter" dans les listes.
+
+L'objectif de l'algorithme est d'affecter les premiers en priorité tant que c'est possible.
+Lorsque sur les premier choix on arrive plus a affecter qui que ce soit, on va passer aux seconds choix etc...
+Ainsi peut importe l'ordre dans lequel on regarde nos étudiants, pour n'importe quelle option on a seulement deux possibilités : 
+- Il est assez haut dans la liste pour qu'on lui affecte l'option
+- Il n'est pas assez haut mais le sera peut être sur une autre itération pour ce choix.
+L'ordre importe peu on va donc simplement parcourir notre liste selon l'ordre donné dans le fichier d'entrée.
