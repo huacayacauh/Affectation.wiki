@@ -60,6 +60,6 @@ Sinon on incrémente normalement i.
 
 ```
 
-* L'étudiant n'ayant plus à être affecté on le supprime pour faire "remonter" d'une position les élèves pas encore affecté
+\* L'étudiant n'ayant plus à être affecté on le supprime pour faire "remonter" d'une position les élèves pas encore affecté
 
 ** Si au cours de l'affectation au moins un étudiant a été affecté ça signifie que d'autres étudiants pas encore affecté ont pu "remonter" dans cette liste.
