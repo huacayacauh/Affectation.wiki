@@ -10,7 +10,7 @@ Si nous avons un nombre « n » d’UE, l’étudiant se verra attribuer la somm
 « 2*n » crédits.
 
 Les crédits ne peuvent pas être répartie n’importe comment. 
--    Au plus 70% des crédits peuvent être placer sur une UE.
+-    Au plus 70% des crédits peuvent être placés sur une UE.
 -    50% des UE doivent avoir au minimum un crédit. 
 -    La totalité des crédits doit être répartie sur l’ensemble des UE.
 
