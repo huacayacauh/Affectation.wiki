@@ -69,4 +69,5 @@ Lorsque sur les premier choix on arrive plus a affecter qui que ce soit, on va p
 Ainsi peut importe l'ordre dans lequel on regarde nos étudiants, pour n'importe quelle option on a seulement deux possibilités : 
 - Il est assez haut dans la liste pour qu'on lui affecte l'option
 - Il n'est pas assez haut mais le sera peut être sur une autre itération pour ce choix.
+
 L'ordre importe peu on va donc simplement parcourir notre liste selon l'ordre donné dans le fichier d'entrée.
