@@ -74,4 +74,7 @@ Ainsi peut importe l'ordre dans lequel on regarde nos étudiants, pour n'importe
 
 L'ordre importe peu on va donc simplement parcourir notre liste selon l'ordre donné dans le fichier d'entrée.
 
-Si on a plusieurs options à affecter, et qu'un étudiant est affecté à une UE pour l'option 1 ET qu'il a utiliser des crédits pour la même UE lors pour l'option 2, alors on va répartir ces crédits entre ses autres choix en les respectant.
+Dans le cas où l'on devrait faire une affectation de plusieurs options, il faut vérifier que l'étudiant ne peux pas être affecté 2 fois à la même UE sur plusieurs options.
+Pour palier a ce cas de figure ce qu'on fait c'est qu'a chaque affectation pour une option:
+On regarde si l'étudiant a déjà été affecté sur une autre option.
+Si c'est le cas on regarde si l'étudiant a mis des crédit dans une UE ou il est déjà affecté et on va répartir tous les crédits de l'UE dans les autres crédits selon l'ordre de ses choix.
